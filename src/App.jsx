@@ -35,9 +35,9 @@ function App() {
           ))}
         </div>
 
-          <Button titulo="Entrar" mensagem="Entrando no aplicativo"/>
+          <Button titulo="Entrar" mensagem="Entrando no aplicativo" desabilitado/>
           <Button titulo="Sair" mensagem="Saindo do aplicativo"/>
-          <Button titulo="Limpar" mensagem="Limpando os campos"/>
+          <Button titulo="Limpar" mensagem="Limpando os campos" desabilitado/>
           <div className="cards">
             <Card titulo="titulo 1" descricao="Descrição 1"/>
             <Card titulo="titulo 2" descricao="Descrição 2"/>

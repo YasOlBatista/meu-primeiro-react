@@ -1,16 +1,17 @@
 import "./Button.css";
 
-function Button({titulo}){
+function Button({titulo, mensagem, desabilitado}) {
 
-    function btnClicar(){
-        alert("botão clicado")
+    function btnClicar(mensagem){
+        alert(mensagem)
     }
     return(
         <button 
-            className="botao" 
-           onClick={() => btnClicar()} 
+            className={`${'botao'} ${desabilitado ? 'botao-desabilitado' : ''}`}
+            disabled={desabilitado}
+            onClick={() => btnClicar(mensagem)} 
         >
-            {titulo}      
+            {titulo} - {desabilitado} - {typeof desabilitado}
         </button>
     )
 }

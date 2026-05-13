@@ -11,5 +11,9 @@
 
 .botao:hover{
     padding: 22px;
+    background-color: bisque;
+}
 
+.botao-desabilitado{
+    opacity: .5;
 }
